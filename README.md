@@ -54,12 +54,14 @@ b.  KCL:<img width="967" height="542" alt="Screenshot 2026-12-09 182720" src="ht
 
 Calculation:
 
-a.   KVL:
+a.   KVL:<img width="1514" height="1600" alt="calc1" src="https://github.com/user-attachments/assets/9319a22f-00e1-4ba2-811c-a8657c0f5603" />
+
  
 
 
 b.  KCL:
 
+<img width="1600" height="1557" alt="calc2" src="https://github.com/user-attachments/assets/e4b56e53-8456-4225-afaf-33b984c493c8" />
 
 
 
