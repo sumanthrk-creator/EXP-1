@@ -43,11 +43,13 @@ CIRCUIT DIAGRAM:
 CIRCUIT DIAGRAM:
 
 
-a.   KVL:
+a.   KVL:<img width="942" height="612" alt="Screenshot 2026-12-09 182709" src="https://github.com/user-attachments/assets/4b666fec-8a32-4ba1-b2d6-3b8cdb840e85" />
+
  
 
 
-b.  KCL:
+b.  KCL:<img width="967" height="542" alt="Screenshot 2026-12-09 182720" src="https://github.com/user-attachments/assets/db2a465e-3b44-4876-8871-64d6d047c28c" />
+
  
 
 Calculation:
@@ -63,11 +65,13 @@ b.  KCL:
 
 Tabulation:
 
-a.   KVL:
+a.   KVL:<img width="1187" height="645" alt="1" src="https://github.com/user-attachments/assets/a196bf91-510a-4000-bebc-ead8cd630f8d" />
+
  
 
 
 b.  KCL:
+<img width="1281" height="551" alt="2" src="https://github.com/user-attachments/assets/860fece9-4394-4a72-8bbb-9e9b4ccbf6ec" />
 
 
 
